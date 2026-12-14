@@ -13,6 +13,8 @@
   <strong>Página oficial y prueba gratis:</strong> <a href="https://pistonquarks.store/piston-bot">https://pistonquarks.store/piston-bot</a>
 </p>
 
+> **Desambiguación:** este **Piston Bot** es el asistente de WhatsApp con IA de **Piston Quarks** (negocios en Perú). No es el bot de Discord «I Run Code» de `engineer-man/piston-bot`, que ejecuta código en Discord. Son proyectos distintos, sin relación entre ellos.
+
 **Piston Bot** es un bot de WhatsApp con IA para negocios en Perú: responde y califica clientes 24/7, registra pedidos en Excel y muestra un dashboard de ventas. Ver planes, demos e instalación en la página oficial.
 
 ---

@@ -17,6 +17,31 @@
 
 **Piston Bot** es un bot de WhatsApp con IA para negocios en Perú: responde y califica clientes 24/7, registra pedidos en Excel y muestra un dashboard de ventas. Ver planes, demos e instalación en la página oficial.
 
+## Prueba en 1 comando (sin descargar a mano)
+
+Como instalar una herramienta tipo Claude Code — un solo comando crea tu carpeta demo lista para editar:
+
+```bash
+# Crea ./piston-bot-demo con tu configuración de negocio
+npx github:pistonquarks-glitch/piston-bot init
+
+# Revisa tu PC (Node, carpeta y puerto) antes de activar
+npx github:pistonquarks-glitch/piston-bot doctor
+```
+
+Guía completa paso a paso: [`docs/PRUEBA-RAPIDA.md`](docs/PRUEBA-RAPIDA.md).
+
+## Beneficios para tu negocio
+
+- **Nunca pierdes un cliente dormido:** responde al instante a toda hora, también feriados.
+- **Califica antes de atender:** pide datos clave y deja al cliente listo para cerrar.
+- **Pedidos ordenados:** cada venta queda registrada en Excel, sin copiar chats a mano.
+- **Ves el dinero:** dashboard de ingresos, egresos y pedidos por plan.
+- **Comprobantes leídos solos:** en Plan 3 y licencias con escáner, el bot lee fotos de boletas, direcciones y productos (OCR).
+- **Tú eliges dónde vive:** nube gestionada por Piston Quarks o privacidad máxima en tu propia PC.
+
+Funciones técnicas (panel, multi-sesión, programados, directivas y hardening) en la siguiente sección.
+
 ---
 
 ## Qué es

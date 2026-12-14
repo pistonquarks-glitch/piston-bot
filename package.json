@@ -1,0 +1,26 @@
+{
+  "name": "piston-bot",
+  "version": "1.0.0",
+  "description": "Piston Bot: bot de WhatsApp con IA para negocios en Perú. Prueba con un solo comando npx.",
+  "homepage": "https://pistonquarks.store/piston-bot",
+  "bin": {
+    "piston-bot": "bin/piston-bot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "whatsapp-bot",
+    "chatbot",
+    "whatsapp-automation",
+    "ia",
+    "negocios",
+    "peru",
+    "piston-quarks"
+  ],
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "node bin/piston-bot.js",
+    "doctor": "node bin/piston-bot.js doctor"
+  }
+}

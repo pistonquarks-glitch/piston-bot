@@ -9,6 +9,12 @@
   Producto de <strong>Piston Quarks</strong>.
 </p>
 
+<p align="center">
+  <strong>Página oficial y prueba gratis:</strong> <a href="https://pistonquarks.store/piston-bot">https://pistonquarks.store/piston-bot</a>
+</p>
+
+**Piston Bot** es un bot de WhatsApp con IA para negocios en Perú: responde y califica clientes 24/7, registra pedidos en Excel y muestra un dashboard de ventas. Ver planes, demos e instalación en la página oficial.
+
 ---
 
 ## Qué es
@@ -107,6 +113,7 @@ ADMIN_TOKEN=pon-un-token-largo-aleatorio
 ## Contacto / comercial
 
 - **Piston Quarks**: https://pistonquarks.com
+- **Piston Bot (oficial)**: https://pistonquarks.store/piston-bot
 - **Soporte/ventas**: canal autorizado por Piston Quarks.
 
 ---
